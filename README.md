@@ -1,6 +1,6 @@
 \# Dual-Fuel Vehicle Telematics ETL \& Alerting Pipeline
 
-
+[![Tests](https://github.com/akshay-sachane/dual-fuel-telematics/actions/workflows/ci.yml/badge.svg)](https://github.com/akshay-sachane/dual-fuel-telematics/actions/workflows/ci.yml)
 
 A production-grade, modular Python + MySQL data engineering pipeline that automates dual-fuel (CNG \& Petrol) vehicle expense tracking, mileage analytics, predictive service countdowns, and stateful HTML email reporting.
 
